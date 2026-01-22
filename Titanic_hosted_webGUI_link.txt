@@ -1,0 +1,24 @@
+======================================================
+  TITANIC SURVIVAL PREDICTION PROJECT SUBMISSION
+======================================================
+
+Name: Isiuwe Otitochukwu
+
+Matric Number: 22CG03187O
+
+Machine Learning Algorithm Used: 
+Neural Network (PyTorch) with Adam Optimizer and Binary Cross-Entropy Loss
+- 3-layer fully connected network (3 → 16 → 8 → 1)
+- Activation: ReLU + Sigmoid
+- Task: Binary Classification (Survival Prediction)
+
+Model Persistence Method Used: 
+PyTorch (.pth format) + Pickle (scaler.pkl)
+
+Live URL of the Hosted Application: 
+https://titanicds-223.streamlit.app/
+
+GitHub Repository Link: 
+https://github.com/Michelle-isiuwe/titanic_ds_
+
+
